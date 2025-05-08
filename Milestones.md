@@ -1,4 +1,4 @@
-# Milestones del Servicio MercadoPago
+# Milestones de Urban Sneakers
 
 ## Documentacion
 **Estado:** open

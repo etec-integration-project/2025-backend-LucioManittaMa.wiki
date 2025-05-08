@@ -1,4 +1,12 @@
-# Issues Cerrados - Servicio MercadoPago
+# Issues Cerrados - Urban Sneakers
+
+## #28: Ajustando documentacion a Urban Sneakers
+**Creado:** 2025-05-08T11:58:58+00:00
+**Cerrado:** 2025-05-08T11:59:04+00:00
+
+Sin descripción
+
+---
 
 ## #27: Ajustando documentacion a Urban Sneakers
 **Creado:** 2025-05-08T11:42:14+00:00

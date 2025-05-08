@@ -1,5 +1,13 @@
 # Issues Cerrados - Urban Sneakers
 
+## #29: Update generate_wiki.py
+**Creado:** 2025-05-08T12:06:00+00:00
+**Cerrado:** 2025-05-08T12:06:12+00:00
+
+Sin descripción
+
+---
+
 ## #28: Ajustando documentacion a Urban Sneakers
 **Creado:** 2025-05-08T11:58:58+00:00
 **Cerrado:** 2025-05-08T11:59:04+00:00

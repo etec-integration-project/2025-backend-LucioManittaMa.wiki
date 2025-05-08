@@ -19,6 +19,3 @@
 - `/api/users`: Gestión de usuarios
 - `/api/orders`: Gestión de órdenes
 
-## Scripts Disponibles
-- `npm start`: Inicia el servidor
-- `npm run dev`: Inicia el servidor en modo desarrollo

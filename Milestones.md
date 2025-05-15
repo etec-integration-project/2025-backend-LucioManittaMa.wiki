@@ -14,3 +14,10 @@
 
 ---
 
+## Autenticación avanzada y seguridad de usuarios
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+

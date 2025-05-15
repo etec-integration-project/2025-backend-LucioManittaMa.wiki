@@ -1,5 +1,39 @@
 # Issues Cerrados - Urban Sneakers
 
+## #31: Mejorando la gestion de productos y de ordenes de compra
+**Creado:** 2025-05-15T14:24:02+00:00
+**Cerrado:** 2025-05-15T14:24:15+00:00
+
+**Milestone:** Mejoras de administración y control de stock
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
+## #30: Gestión avanzada de productos y seguimiento de órdenes
+**Creado:** 2025-05-15T13:32:40+00:00
+**Cerrado:** 2025-05-15T14:24:17+00:00
+
+**Milestone:** Mejoras de administración y control de stock
+
+**Labels:** enhancement
+
+Esta actualización introduce varias mejoras clave:
+
+    Stock separado por talle en lugar de un stock total.
+
+    Se agregó seguimiento de órdenes visible tanto para admins como usuarios.
+
+    Los administradores ahora pueden:
+
+        Cargar productos con stock individual por talle.
+
+        Editar productos desde una nueva página exclusiva de administración.
+
+---
+
 ## #29: Update generate_wiki.py
 **Creado:** 2025-05-08T12:06:00+00:00
 **Cerrado:** 2025-05-08T12:06:12+00:00

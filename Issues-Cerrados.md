@@ -1,5 +1,39 @@
 # Issues Cerrados - Urban Sneakers
 
+## #33: Eliminando secretos sensibles
+**Creado:** 2025-05-16T17:45:24+00:00
+**Cerrado:** 2025-05-16T17:45:31+00:00
+
+Sin descripción
+
+---
+
+## #32: Mejoras en autenticación: recuperación de contraseña y login con redes
+**Creado:** 2025-05-15T14:27:51+00:00
+**Cerrado:** 2025-05-16T17:45:32+00:00
+
+**Milestone:** Autenticación avanzada y seguridad de usuarios
+
+**Labels:** enhancement
+
+Esta issue agrupa mejoras planificadas para el sistema de autenticación:
+
+    Implementar recuperación de contraseña por correo.
+
+    Agregar autenticación con:
+
+        Google
+
+        Facebook (y otras redes si se desea)
+
+    Validación de email en el registro:
+
+        Verificar que el dominio parezca real (ej. evitar @asdasd.com).
+
+Estas mejoras buscan facilitar el acceso de los usuarios y aumentar la seguridad del sistema.
+
+---
+
 ## #31: Mejorando la gestion de productos y de ordenes de compra
 **Creado:** 2025-05-15T14:24:02+00:00
 **Cerrado:** 2025-05-15T14:24:15+00:00

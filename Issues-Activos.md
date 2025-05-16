@@ -3,6 +3,10 @@
 ## #32: Mejoras en autenticación: recuperación de contraseña y login con redes
 **Creado:** 2025-05-15T14:27:51+00:00
 
+**Milestone:** Autenticación avanzada y seguridad de usuarios
+
+**Labels:** enhancement
+
 Esta issue agrupa mejoras planificadas para el sistema de autenticación:
 
     Implementar recuperación de contraseña por correo.

@@ -1,5 +1,15 @@
 # Issues Cerrados - Urban Sneakers
 
+## #34: Finalizando inicio de sesion con google recuperacion de contraseña y …
+**Creado:** 2025-05-19T15:59:04+00:00
+**Cerrado:** 2025-05-19T15:59:11+00:00
+
+**Labels:** bug
+
+…errores varios
+
+---
+
 ## #33: Eliminando secretos sensibles
 **Creado:** 2025-05-16T17:45:24+00:00
 **Cerrado:** 2025-05-16T17:45:31+00:00

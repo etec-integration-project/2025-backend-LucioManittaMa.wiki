@@ -4,6 +4,8 @@
 **Creado:** 2025-05-19T15:59:04+00:00
 **Cerrado:** 2025-05-19T15:59:11+00:00
 
+**Milestone:** Autenticación avanzada y seguridad de usuarios
+
 **Labels:** bug
 
 …errores varios

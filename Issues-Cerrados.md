@@ -1,5 +1,13 @@
 # Issues Cerrados - Urban Sneakers
 
+## #35: Corrigiendo errores y finalizando inicio de sesion con redes
+**Creado:** 2025-05-20T18:23:47+00:00
+**Cerrado:** 2025-05-20T18:24:01+00:00
+
+Sin descripción
+
+---
+
 ## #34: Finalizando inicio de sesion con google recuperacion de contraseña y …
 **Creado:** 2025-05-19T15:59:04+00:00
 **Cerrado:** 2025-05-19T15:59:11+00:00

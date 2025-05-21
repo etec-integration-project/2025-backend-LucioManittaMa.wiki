@@ -1,5 +1,25 @@
 # Issues Cerrados - Urban Sneakers
 
+## #37: Solucion productos con imagen que no se muestra
+**Creado:** 2025-05-21T13:47:58+00:00
+**Cerrado:** 2025-05-21T13:48:04+00:00
+
+Sin descripción
+
+---
+
+## #36: Solucion de carga de productos mediante imagen URL
+**Creado:** 2025-05-21T13:46:35+00:00
+**Cerrado:** 2025-05-21T13:48:05+00:00
+
+**Milestone:** Errores
+
+**Labels:** bug
+
+Sin descripción
+
+---
+
 ## #35: Corrigiendo errores y finalizando inicio de sesion con redes
 **Creado:** 2025-05-20T18:23:47+00:00
 **Cerrado:** 2025-05-20T18:24:01+00:00

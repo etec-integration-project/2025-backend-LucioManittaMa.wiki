@@ -21,3 +21,10 @@
 
 ---
 
+## Errores
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+

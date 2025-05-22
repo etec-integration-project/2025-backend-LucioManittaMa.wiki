@@ -28,3 +28,10 @@
 
 ---
 
+## Mejoras UX y gestión avanzada
+**Estado:** open
+
+**Descripción:** Incluye todas las mejoras de experiencia de usuario, seguridad en formularios y administración avanzada de productos.
+
+---
+

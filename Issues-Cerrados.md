@@ -1,5 +1,25 @@
 # Issues Cerrados - Urban Sneakers
 
+## #41: Mejora de busqueda con elastcsearch
+**Creado:** 2025-06-02T12:45:38+00:00
+**Cerrado:** 2025-06-02T12:45:47+00:00
+
+Sin descripción
+
+---
+
+## #40: Implementar Búsqueda Avanzada con Elasticsearch
+**Creado:** 2025-06-02T12:43:38+00:00
+**Cerrado:** 2025-06-02T12:45:48+00:00
+
+**Milestone:** Mejora de Búsqueda
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #39: mejoras en formularios de usuario, cambio de contraseña y gestión de …
 **Creado:** 2025-05-22T13:49:03+00:00
 **Cerrado:** 2025-05-22T13:49:12+00:00

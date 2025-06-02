@@ -35,3 +35,10 @@
 
 ---
 
+## Mejora de Búsqueda
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+
